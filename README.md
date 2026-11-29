@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Advanced AI Résumé Enhancer project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Optical reviewer comparing a resume with a job brief and report" width="220">
 </p>
 
 <h1 align="center">Advanced AI Résumé Enhancer</h1>
